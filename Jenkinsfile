@@ -7,7 +7,7 @@ pipeline {
     }
  
     environment {
-        IMAGE_NAME = "ashishm0220>/flask-ci-cd-demo"
+        IMAGE_NAME = "ashishm0220/aws-flask-cicd"
         APP_HOST = "<APP_PRIVATE_IP>"
         APP_USER = "deployer"
     }
